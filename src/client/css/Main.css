@@ -1,0 +1,59 @@
+body {
+    background-color: #f8f9fa;
+}
+
+/* Post CSS */
+.time-text {
+    text-align: right;
+}
+
+.main-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+.post {
+    border: 1px solid #dfe1e5;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: #ffffff;
+    transition: box-shadow 0.3s;
+}
+
+.post:hover {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+}
+
+.user-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.post-title {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.5rem;
+    padding: 0;
+}
+
+.post-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 1rem;
+}
+
+.post-content {
+    max-height: 100px;
+    overflow: hidden;
+}
+
+.liked {
+    color: red;
+}
