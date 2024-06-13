@@ -27,14 +27,14 @@
 ?>
 
 <div class="container">
-    <div class="row">
+    <div class="row banner2">
         <div class="col-1">
             <i id="back-history-button" class="bi bi-chevron-left align-middle"></i>
         </div>
         <div class="col">
             <h5 id="chapter-title" class="font-weight-bold"></h5>
         </div>
-        <div class="col-2">
+        <div style="display: flex" class="col-2">
             <span><i id="like-icon" class="bi bi-fire"></i></span>
             <span id="like-span"></span>
         </div>
@@ -43,7 +43,7 @@
             <img id="user_icon_img" src="" alt="User Icon" width="30" height="30">
         </div>
     </div>
-    <div class="row">
+    <div class="row banner">
         <div class="col">
             <button id="load-story-button" class="btn btn-block"">Story</button>
         </div>
