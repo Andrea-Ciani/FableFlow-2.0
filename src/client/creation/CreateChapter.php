@@ -14,7 +14,7 @@
             <div class="card">
                 <div class="card-header">
                     <div class="text-center">
-                        <h2>Create a new Chapters</h2>
+                        <h2>Create a new Chapter</h2>
                     </div>
                 </div>
                 <div class="card-body">
