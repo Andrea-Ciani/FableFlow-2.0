@@ -57,6 +57,7 @@ header > * {
 
 /* Notifications */
 .notification-menu {
+    border-radius: 25px;
     display: none;
     position: absolute;
     background-color: #f9f9f9;
