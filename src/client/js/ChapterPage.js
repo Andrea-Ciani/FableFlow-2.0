@@ -87,9 +87,9 @@ document.addEventListener('DOMContentLoaded', function() {
             document.getElementById("chapter-title").innerHTML = response["post_title"] + ": " + response["story_title"];
             document.getElementById("like-span").innerHTML = response["num_likes"];
             document.getElementById("like-icon").className = response["liked"] == 0 ? "bi bi-fire" : "bi bi-fire like-clicked";
-            document.getElementById("user_icon").username = "/FableFlow/resources/icons/" + response["user_icon"];
+            document.getElementById("user_icon").username = response["username"];
             document.getElementById("username-span").innerHTML = response["username"];
-            document.getElementById("user_icon_img").src = response["user_icon"];
+            document.getElementById("user_icon_img").src = "/FableFlow/resources/icons/" + response["user_icon"];
         },
         error: function(error) {
             console.log("Error loading page content.");
