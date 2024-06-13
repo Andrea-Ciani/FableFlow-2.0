@@ -20,14 +20,15 @@
                                     '/FableFlow/src/client/js/Story.js',
                                     '/FableFlow/src/client/js/PoolOverview.js',
                                     '/FableFlow/src/client/js/PoolCreation.js',
-                                    '/FableFlow/src/client/js/PoolUserView.js');
+                                    '/FableFlow/src/client/js/PoolUserView.js',
+                                    'https://cdnjs.cloudflare.com/ajax/libs/jquery-datetimepicker/2.5.20/jquery.datetimepicker.full.min.js');
 
     require $_SERVER['DOCUMENT_ROOT'] . '/FableFlow/src/client/Header.php';
     require $_SERVER['DOCUMENT_ROOT'] . '/FableFlow/src/server/utilities/DbHelper.php';
 ?>
 
 <div class="container">
-    <div class="row banner2">
+    <div class="row">
         <div class="col-1">
             <i id="back-history-button" class="bi bi-chevron-left align-middle"></i>
         </div>
@@ -44,16 +45,16 @@
         </div>
     </div>
     <div class="row banner">
-        <div class="col">
+        <div class="col category">
             <button id="load-story-button" class="btn btn-block"">Story</button>
         </div>
-        <div class="col">
+        <div class="col category">
             <button id="load-pools-button" class="btn btn-block">Pools</button>
         </div>
-        <div class="col">
+        <div class="col category">
             <button id="load-proposals-button" class="btn btn-block">Proposals</button>
         </div>
-        <div class="col">
+        <div class="col category">
             <button id="load-comments-button" class="btn btn-block">Comments</button>
         </div>
     </div>
