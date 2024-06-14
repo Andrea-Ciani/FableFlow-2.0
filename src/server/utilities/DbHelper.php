@@ -189,7 +189,7 @@
                 }
                 $statement->bind_param(implode('', $types), ...$params);
             }
-        
+            
             $statement->execute();
         
             $queryType = strtoupper(strtok(trim($query), " "));
@@ -388,6 +388,7 @@
         public function follow($followed, $follower) {
             $query = "INSERT INTO " . Tables::Followers->value . " (followed, follower) VALUES (?, ?)";
             $stmt = $this->db->prepare($query);
+            error_log("CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC");
             $stmt->bind_param("ss", $followed, $follower);
             return $stmt->execute();
             $stmt->close();

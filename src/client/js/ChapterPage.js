@@ -136,6 +136,7 @@ function updateChapterLike(chapterId) {
             response = JSON.parse(response);
             document.getElementById("like-span").innerHTML = response["likes"];
             document.getElementById("like-icon").className = response["status"] == 0 ? "bi bi-fire" : "bi bi-fire like-clicked";
+            
         },
         error: function() {
             console.log("Error updating likes.");
