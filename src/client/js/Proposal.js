@@ -5,7 +5,6 @@ function updateProposalLike(proposalId) {
         data: { proposalId: proposalId },
         success: function(response) {            
             response = JSON.parse(response);
-            console.log("Response:", response);
             document.getElementById("proposal-like-span").innerHTML = response.likes;
             document.getElementById("proposal-like-icon").className = response.status == 0 ? "bi bi-fire" : "bi bi-fire liked";
         },

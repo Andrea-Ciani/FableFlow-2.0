@@ -371,7 +371,6 @@
                 $query .= " WHERE " . implode(' AND ', $conditionsImploded);
             }
 
-            error_log($query);
             $this->db->query($query);
         }
 
@@ -388,7 +387,6 @@
         public function follow($followed, $follower) {
             $query = "INSERT INTO " . Tables::Followers->value . " (followed, follower) VALUES (?, ?)";
             $stmt = $this->db->prepare($query);
-            error_log("CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC");
             $stmt->bind_param("ss", $followed, $follower);
             return $stmt->execute();
             $stmt->close();

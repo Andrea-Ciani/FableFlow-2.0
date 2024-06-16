@@ -81,7 +81,6 @@ document.addEventListener('DOMContentLoaded', function() {
         url: "/FableFlow/src/server/api/GetChapter.php",
         data: { chapterId: getChapterId(window.location.href) },
         success: function(response) {
-            console.log(response);
             response = response[0];
 
             document.getElementById("chapter-title").innerHTML = response["post_title"] + ": " + response["story_title"];
